@@ -1,0 +1,70 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #111;
+  color: #eee;
+}
+
+header {
+  background: #222;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  color: gold;
+}
+
+nav button {
+  margin: 0 0.5rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  border: none;
+  background: gold;
+  color: #111;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.producto {
+  background: #1c1c1c;
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.4);
+}
+
+.producto img {
+  max-width: 100%;
+  height: 150px;
+  object-fit: contain;
+}
+
+.hidden {
+  display: none;
+}
+
+#checkoutForm {
+  padding: 2rem;
+  background: #222;
+}
+
+form label {
+  display: block;
+  margin: 1rem 0;
+}
+
+form input {
+  padding: 0.5rem;
+  width: 100%;
+}

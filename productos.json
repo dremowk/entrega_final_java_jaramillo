@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "nombre": "Set Dragon Knight",
+    "precio": 50,
+    "imagen": "https://i.ibb.co/jM4gkLX/dragon.png"
+  },
+  {
+    "id": 2,
+    "nombre": "Set Dark Phoenix",
+    "precio": 60,
+    "imagen": "https://i.ibb.co/4YtW7dS/phoenix.png"
+  },
+  {
+    "id": 3,
+    "nombre": "Set Black Dragon",
+    "precio": 55,
+    "imagen": "https://i.ibb.co/nzGfKkV/blackdragon.png"
+  },
+  {
+    "id": 4,
+    "nombre": "Set Great Dragon",
+    "precio": 70,
+    "imagen": "https://i.ibb.co/Y7dHb9V/greatdragon.png"
+  },
+  {
+    "id": 5,
+    "nombre": "Set Guardian",
+    "precio": 45,
+    "imagen": "https://i.ibb.co/kXY8hZz/guardian.png"
+  },
+  {
+    "id": 6,
+    "nombre": "Set Divine",
+    "precio": 65,
+    "imagen": "https://i.ibb.co/gW0nF5m/divine.png"
+  }
+]

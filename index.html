@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tienda MU Online</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </head>
+  <body>
+    <header>
+      <h1>MU Online Shop</h1>
+      <nav>
+        <button id="btnInicio">Inicio</button>
+        <button id="btnCarrito">Carrito (<span id="cartCount">0</span>)</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="productos" class="productos"></section>
+    </main>
+
+    <!-- Modal Checkout -->
+    <section id="checkoutForm" class="hidden">
+      <h2>Finalizar Compra</h2>
+      <form id="formCheckout">
+        <label
+          >Nombre:
+          <input type="text" id="nombre" value="Gabriel Jaramillo" required />
+        </label>
+        <label
+          >Email:
+          <input
+            type="email"
+            id="email"
+            value="cliente@muonline.com"
+            required
+          />
+        </label>
+        <label
+          >Dirección:
+          <input
+            type="text"
+            id="direccion"
+            value="Castillo de Lorencia 123"
+            required
+          />
+        </label>
+        <button type="submit">Confirmar Pedido</button>
+      </form>
+    </section>
+
+    <script src="app.js"></script>
+  </body>
+</html>

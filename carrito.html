@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Carrito de Compras</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Carrito de Compras</h1>
+      <nav>
+        <a href="index.html">⬅ Volver a la tienda</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="detalleCarrito" class="productos"></section>
+      <div id="resumenTotal" class="total"></div>
+      <div class="acciones-carrito">
+        <button id="vaciarCarrito">Vaciar carrito</button>
+        <button id="finalizarCompra">Finalizar compra</button>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        renderCarritoDetalle();
+
+        document
+          .getElementById("vaciarCarrito")
+          .addEventListener("click", () => {
+            carrito = [];
+            guardarCarrito();
+            renderCarritoDetalle();
+            Swal.fire(
+              "Carrito vacío",
+              "Se eliminaron todos los productos",
+              "info"
+            );
+          });
+
+        document
+          .getElementById("finalizarCompra")
+          .addEventListener("click", () => {
+            if (carrito.length === 0) {
+              Swal.fire(
+                "Carrito vacío",
+                "Agrega algún producto antes de finalizar",
+                "warning"
+              );
+              return;
+            }
+            Swal.fire({
+              icon: "success",
+              title: "Compra confirmada",
+              text: "¡Gracias por tu compra en la Tienda MU Online!",
+            });
+            carrito = [];
+            guardarCarrito();
+            renderCarritoDetalle();
+          });
+      });
+    </script>
+  </body>
+</html>
